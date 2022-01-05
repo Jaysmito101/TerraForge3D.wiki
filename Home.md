@@ -1,3 +1,1 @@
-Welcome to the TerraGen3D wiki!
-
-WORK IN PROGRESS ...
+# Docs moved to https://terraforge3d.gitbook.io/docs
